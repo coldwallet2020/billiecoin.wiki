@@ -22,7 +22,7 @@ If you are asking for a important investment to start up or develop a for-profit
 
 **6) Post your proposal early and make yourself ready for inquiry**
 
-The voting window end 1662 blocks (or just under 3 days) before the superblock. To give the masternode operators enough time to examine, investigate and vote on your proposal, you must post it well in advance of the voting deadline - it's better to wait for the next superblock than to rush! Most masternodes will see your proposal for the first time once it appears on the blockchain or on the Billiecoin Discord. The first few hours of debate between masternode owners typically bring up a lot of questions and can be critical to influence opinion and voting, so make yourself available during this period.
+The voting window end 4320 blocks (or just under 3 days) before the superblock. To give the masternode operators enough time to examine, investigate and vote on your proposal, you must post it well in advance of the voting deadline - it's better to wait for the next superblock than to rush! Most masternodes will see your proposal for the first time once it appears on the blockchain or on the Billiecoin Discord. The first few hours of debate between masternode owners typically bring up a lot of questions and can be critical to influence opinion and voting, so make yourself available during this period.
 
 **7) Keep the community updated when your proposal passes**
 
