@@ -1,4 +1,4 @@
-![](https://billiecoin.green/wiki/bilcowiki.png)
+![](https://billiecoin.green/wiki/bilcowiki300.png)
 
 * [Home](https://github.com/coldwallet2020/billiecoin/wiki)
 * [FAQ](https://github.com/coldwallet2020/billiecoin/wiki/FAQ)
