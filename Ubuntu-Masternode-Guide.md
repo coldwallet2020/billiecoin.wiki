@@ -1,4 +1,4 @@
-![](https://billiecoin.green/wiki/bmn1.png)
+![](https://b.billiecoin.green/wiki/b0.png)
 
 ***
 # Setup Version 1.0
@@ -18,11 +18,11 @@ Tested on Ubuntu 16.04 and 18.04
 ## LET'S GET STARTED!
 Start your Billiecoin wallet and wait for your wallet to fully sync with the network.
 
-![](https://billiecoin.green/wiki/bmn2.png)
+![](https://b.billiecoin.green/wiki/b1.png)
 
 In Menu Click >Settings >Options then Wallet TAB - Check mark the Show Masternodes Tab.
 
-![](https://billiecoin.green/wiki/bmn3.png)
+![](https://b.billiecoin.green/wiki/b2.png)
 
 Next in Menu Click >Tools >Debug console
 
@@ -38,7 +38,7 @@ This will generate your new Masternode's receiving address!
 
 Please copy/paste this string to the notepad file, as well.
 
-![](https://billiecoin.green/wiki/bmn4.png)
+![](https://b.billiecoin.green/wiki/b3.png)
 
 ### Financing your Masternode (depositing 25,000 BILCO to your "0" address)
 
@@ -48,7 +48,7 @@ From wherever you currently hold your 25,000 BILCO (exchange, another Billiecoin
 
 IMPORTANT: You must send EXACTLY 25,000 BILCO to this address, no more, no less, to be eligible to run a Masternode!
 
-![](https://billiecoin.green/wiki/bmn5.png)
+![](https://b.billiecoin.green/wiki/b4.png)
 
 Once you have initiated the transaction, you must wait for 15 confirmations so your address is eligible to be associated with your new Masternode. This usually takes a maximum of 30 minutes.
 
@@ -109,9 +109,7 @@ billiecoind -daemon
 
 `billiecoin-cli getblocktemplate`
 
-![](https://billiecoin.green/wiki/bmn6.png)
-
-![](https://billiecoin.green/wiki/bmn7.png)
+![](https://b.billiecoin.green/wiki/sync.png)
 
 ### You now need to create a customized .billiecoincore/billiecoin.conf file.
 ```
@@ -123,17 +121,14 @@ joe /root/.billiecoincore/billiecoin.conf
 ```
 ### Copy/paste the following
 ```
-#----
 rpcuser=XXXXXXXXXXXXX
 rpcpassword=XXXXXXXXXXXXXXXXXXXXXXXXXXXX
 rpcallowip=127.0.0.1
 rpcport=5379
-#----
 listen=1
 server=1
 daemon=1
 maxconnections=256
-#--------------------
 masternode=1
 masternodeprivkey=XXXXXXXXXXXXXXXXXXXXXXX
 externalip=XXX.XXX.XXX.XXX:5369
@@ -233,7 +228,7 @@ At this point, your remote masternode is synchronized and chatting with the netw
 
 You may now start your masternode! Go back to your local wallet.
 
-![](https://billiecoin.green/wiki/bmn8.png)
+![](https://b.billiecoin.green/wiki/b5.png)
 
 **MENU :** Masternodes
 **CLICK :** ‘Start Missing’ -OR- Select new Masternode and click ‘Initialize masternode’
@@ -269,7 +264,7 @@ Press Control-K-X to save and exit.
 
 `billiecoin-cli masternode status`
 
-![](https://billiecoin.green/wiki/bmn10.png)
+![](https://b.billiecoin.green/wiki/status.png)
 
 Did it work? You should see the message **"Masternode successfully started".**
 
