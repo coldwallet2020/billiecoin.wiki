@@ -2,7 +2,6 @@
 
 * [Home](https://github.com/coldwallet2020/billiecoin/wiki)
 * [FAQ](https://github.com/coldwallet2020/billiecoin/wiki/FAQ)
-* [Transparency](https://github.com/coldwallet2020/billiecoin/wiki/Transparency)
 * [RPC API Commands](https://github.com/coldwallet2020/billiecoin/wiki/RPC-API-Commands)
 * [Moving Wallet](https://github.com/coldwallet2020/billiecoin/wiki/Moving-BillieCoin-wallet-to-another-computer)
 * [Official Website](https://billiecoin.green)
